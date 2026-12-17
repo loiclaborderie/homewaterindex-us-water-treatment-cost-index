@@ -1,0 +1,51 @@
+state,abbr,hardness_gpg,hardness_ppm,usgs_tier,epa_ucmr5_pfas_activity,softener_needed,pfas_stage_needed,treatment_path,salt_bags_per_year,salt_cost_per_year_usd,ten_year_cost_low_usd,ten_year_cost_high_usd,cost_rank_low
+Alabama,AL,3.8,65,Moderately Hard,High (Industrial/Tennessee River),False,True,Certified under-sink RO only,0.0,0,2309,3800,34
+Alaska,AK,3.2,55,Soft,Moderate (Localized/AFFF sites),False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,47
+Arizona,AZ,17.5,299,Very Hard,High (Metro Phoenix/Tucson),True,True,Salt softener + certified under-sink RO,12.0,90,5324,7048,3
+Arkansas,AR,3.5,60,Soft–Mod. Hard,Low–Moderate,False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,46
+California,CA,11.8,202,Very Hard,High (SoCal/Central Valley),True,True,Salt softener + certified under-sink RO,8.1,61,5032,6756,7
+Colorado,CO,8.2,140,Hard,Moderate–High (Front Range),True,True,Salt softener + certified under-sink RO,5.6,42,4847,6571,13
+Connecticut,CT,2.6,44,Soft,Moderate–High,False,True,Certified under-sink RO only,0.0,0,2309,3800,37
+Delaware,DE,4.5,77,Moderately Hard,High (New Castle County),False,True,Certified under-sink RO only,0.0,0,2309,3800,33
+Florida,FL,13.5,231,Very Hard,High (Urban coastal aquifers),True,True,Salt softener + certified under-sink RO,9.2,69,5119,6843,5
+Georgia,GA,2.8,48,Soft,High (NW carpet/textile corridor),False,True,Certified under-sink RO only,0.0,0,2309,3800,36
+Hawaii,HI,3.9,67,Moderately Hard,Moderate (Oahu aquifers),False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,45
+Idaho,ID,10.6,181,Very Hard,Low–Moderate,True,False,Salt softener only,7.3,54,2661,2894,25
+Illinois,IL,11.5,197,Very Hard,High (Chicagoland/industrial),True,True,Salt softener + certified under-sink RO,7.9,59,5016,6740,9
+Indiana,IN,19.0,325,Very Hard,Moderate–High,True,True,Salt softener + certified under-sink RO,13.0,98,5401,7125,1
+Iowa,IA,13.0,222,Very Hard,Moderate,True,False,Salt softener only,8.9,67,2784,3017,20
+Kansas,KS,14.2,243,Very Hard,Moderate,True,False,Salt softener only,9.7,73,2846,3079,19
+Kentucky,KY,8.8,150,Hard,Moderate–High (Ohio River),True,True,Salt softener + certified under-sink RO,6.0,45,4878,6602,12
+Louisiana,LA,6.4,109,Moderately Hard,Moderate–High,False,True,Certified under-sink RO only,0.0,0,2309,3800,29
+Maine,ME,2.3,39,Soft,High (Biosolids/groundwater),False,True,Certified under-sink RO only,0.0,0,2309,3800,40
+Maryland,MD,5.2,89,Moderately Hard,Moderate–High,False,True,Certified under-sink RO only,0.0,0,2309,3800,31
+Massachusetts,MA,2.5,43,Soft,High (State 20 ppt PFAS6 rule),False,True,Certified under-sink RO only,0.0,0,2309,3800,39
+Michigan,MI,8.9,152,Hard,High (Strict state PFAS MCLs),True,True,Salt softener + certified under-sink RO,6.1,46,4883,6607,11
+Minnesota,MN,11.2,192,Very Hard,High (East Metro/3M corridor),True,True,Salt softener + certified under-sink RO,7.7,57,5001,6725,10
+Mississippi,MS,2.4,41,Soft,Low–Moderate,False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,48
+Missouri,MO,9.5,162,Hard,Moderate,True,False,Salt softener only,6.5,49,2605,2838,27
+Montana,MT,10.2,174,Hard,Low–Moderate,True,False,Salt softener only,7.0,52,2641,2874,26
+Nebraska,NE,12.8,219,Very Hard,Low–Moderate,True,False,Salt softener only,8.8,66,2774,3007,21
+Nevada,NV,15.8,270,Very Hard,Moderate,True,False,Salt softener only,10.8,81,2928,3161,17
+New Hampshire,NH,2.6,44,Soft,High (Southern NH plumes),False,True,Certified under-sink RO only,0.0,0,2309,3800,38
+New Jersey,NJ,7.4,127,Hard,High (Strict state PFOA/PFOS),True,True,Salt softener + certified under-sink RO,5.1,38,4806,6530,15
+New Mexico,NM,18.2,311,Very Hard,High (Localized/airbase plumes),True,True,Salt softener + certified under-sink RO,12.5,93,5360,7084,2
+New York,NY,4.6,79,Moderately Hard,High (Long Island/Hudson Valley),False,True,Certified under-sink RO only,0.0,0,2309,3800,32
+North Carolina,NC,2.9,50,Soft,High (Cape Fear / GenX basin),False,True,Certified under-sink RO only,0.0,0,2309,3800,35
+North Dakota,ND,11.4,195,Very Hard,Low,True,False,Salt softener only,7.8,59,2702,2935,22
+Ohio,OH,11.6,198,Very Hard,High (Ohio River/industrial),True,True,Salt softener + certified under-sink RO,7.9,60,5021,6745,8
+Oklahoma,OK,10.8,185,Very Hard,Moderate,True,False,Salt softener only,7.4,55,2671,2904,24
+Oregon,OR,1.9,32,Soft,Low–Moderate,False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,50
+Pennsylvania,PA,7.8,133,Hard,High (SE PA & industrial basins),True,True,Salt softener + certified under-sink RO,5.3,40,4826,6550,14
+Rhode Island,RI,2.2,38,Soft,Moderate–High,False,True,Certified under-sink RO only,0.0,0,2309,3800,41
+South Carolina,SC,2.1,36,Soft,High (Coastal/industrial basins),False,True,Certified under-sink RO only,0.0,0,2309,3800,42
+South Dakota,SD,14.5,248,Very Hard,Low–Moderate,True,False,Salt softener only,9.9,74,2861,3094,18
+Tennessee,TN,5.8,99,Moderately Hard,Moderate,False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,43
+Texas,TX,14.8,253,Very Hard,High (DFW/San Antonio/Houston),True,True,Salt softener + certified under-sink RO,10.1,76,5186,6910,4
+Utah,UT,16.5,282,Very Hard,Moderate,True,False,Salt softener only,11.3,85,2964,3197,16
+Vermont,VT,4.2,72,Moderately Hard,Moderate (Bennington/localized),False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,44
+Virginia,VA,5.4,92,Moderately Hard,Moderate–High,False,True,Certified under-sink RO only,0.0,0,2309,3800,30
+Washington,WA,2.0,34,Soft,Moderate (Localized well plumes),False,False,No routine softener or PFAS stage — verify your CCR and UCMR5 result first,0.0,0,0,0,49
+West Virginia,WV,6.8,116,Moderately Hard,High (Ohio River corridor),False,True,Certified under-sink RO only,0.0,0,2309,3800,28
+Wisconsin,WI,12.2,209,Very Hard,High (Madison/Marinette/wells),True,True,Salt softener + certified under-sink RO,8.3,63,5052,6776,6
+Wyoming,WY,11.0,188,Very Hard,Low,True,False,Salt softener only,7.5,56,2682,2915,23
