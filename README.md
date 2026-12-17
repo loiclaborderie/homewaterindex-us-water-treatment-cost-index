@@ -1,0 +1,57 @@
+# U.S. Home Water Treatment Cost Index (2026)
+
+Open-data CSV dataset combining 50-state water hardness and EPA UCMR5 PFAS activity with verified equipment price ranges and a modeled 10-year treatment-cost range for a typical 3-person municipal household.
+
+- **Full Interactive Study, Methodology & State Planner:** [HomeWaterIndex — U.S. Home Water Treatment Cost Index & 10-Year Planner](https://homewaterindex.com/data/water-treatment-cost-index)
+- **State Hardness & EPA UCMR5 PFAS Study:** [HomeWaterIndex — 50-State Water Hardness & EPA UCMR5 PFAS Index](https://homewaterindex.com/guides/us-water-hardness-pfas-by-state)
+- **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+## Files
+
+| File | Rows | Description |
+| :--- | ---: | :--- |
+| `us-water-treatment-cost-index-2026.csv` | 50 | State hardness (GPG/ppm), USGS tier, EPA UCMR5 PFAS activity tier, treatment flags, salt use, and modeled 10-year cost range |
+
+## Primary Data Sources
+
+1. **U.S. Geological Survey (USGS) Water Hardness Classification:** state-level municipal and groundwater ranges mapped to soft / moderately hard / hard / very hard tiers (`mg/L as CaCO3`; 1 GPG = 17.1 mg/L).
+2. **U.S. EPA Fifth Unregulated Contaminant Monitoring Rule (UCMR5) Occurrence Data & PFAS National Primary Drinking Water Regulation (2024):** finalized UCMR5 dataset (final data 2026) and 4.0 ppt PFOA/PFOS MCL framework used to assign state PFAS activity tiers. State tiers are transcribed from the published HomeWaterIndex 50-state study (updated 2026-12-16).
+3. **Verified manufacturer pricing (2026-12-16):** SoftPro Elite, SpringWell SS1, Aquasana SmartFlow RO, Waterdrop G3P800, and SpringWell CF1 official pages.
+
+## Cost Model Assumptions
+
+- **Household:** 3 people, municipal water, 75 gallons/person/day.
+- **Softener stage (included when state average hardness ≥ 7.0 GPG):** `$1,367–$1,600` equipment + `$750` plumber installation + salt. Salt formula: `people × 75 × 365 × GPG ÷ 3,000 grains/lb`, priced at `$7.50` per 40-lb bag, over 10 years.
+- **PFAS/POU stage (included when state UCMR5 PFAS activity tier is High or Moderate–High):** certified under-sink RO; `$225–$999` equipment + `$0–$250` install allowance + `$95–$125/yr` replacement filters.
+- **Excluded:** optional whole-house catalytic carbon filter for chlorine/chloramine (SpringWell CF1 `$1,092–$1,365`), water testing, private-well treatment (iron/sulfur/bacteria), permits, and plumbing loop changes.
+- **Thresholds:** softener prefilled at ≥ 7.0 GPG; under-sink RO prefilled only for High or Moderate–High state PFAS tiers. Other tiers are test-first because local water systems vary.
+
+## Key Findings (2026 Snapshot)
+
+- **Highest modeled 10-year core cost:** Indiana (`$4,267–$5,824`), New Mexico (`$4,226–$5,783`), Arizona (`$4,190–$5,747`), Texas (`$4,052–$5,609`), Florida (`$3,985–$5,542`).
+- **27 states** average at least 7 GPG and trigger the softener stage; **30 states** fall in High or Moderate–High PFAS tiers; **15 states** trigger both.
+- **8 states** trigger neither routine stage on state averages alone: Alaska, Arkansas, Hawaii, Mississippi, Oregon, Tennessee, Vermont, and Washington — always verify your own CCR and UCMR5 result before ruling out treatment.
+- Softener salt use scales with hardness: at 14.8 GPG and 3 people, salt use is about `10.1 bags/yr` (`$760` over 10 years at `$7.50/bag`).
+
+## File Schema (`us-water-treatment-cost-index-2026.csv`)
+
+| Column | Description |
+| :--- | :--- |
+| `state` / `abbr` | U.S. state |
+| `hardness_gpg` / `hardness_ppm` | State average hardness (grains per gallon; mg/L as CaCO3) |
+| `usgs_tier` | USGS hardness classification |
+| `epa_ucmr5_pfas_activity` | State PFAS activity tier from the 50-state USGS/EPA UCMR5 study |
+| `softener_needed` | `true` when state average hardness ≥ 7.0 GPG |
+| `pfas_stage_needed` | `true` when state PFAS tier is High or Moderate–High |
+| `treatment_path` | Core treatment path under the model thresholds |
+| `salt_bags_per_year` / `salt_cost_per_year_usd` | Estimated 3-person household salt use and annual cost |
+| `ten_year_cost_low_usd` / `ten_year_cost_high_usd` | Modeled 10-year core treatment cost range (USD) |
+| `cost_rank_low` | Rank by low-end 10-year cost (1 = highest) |
+
+## Limitations
+
+State averages are not household, utility, or ZIP-code measurements. UCMR5 results cover public water systems sampled under the rule, not private wells. Local contaminants (lead service lines, arsenic, nitrate, radon, localized PFAS plumes) can change the treatment plan. This dataset is a budget-planning tool, not medical advice or a lab result.
+
+## Citation
+
+> HomeWaterIndex (2026). *U.S. Home Water Treatment Cost Index & 10-Year Planner (2026)*. https://homewaterindex.com/data/water-treatment-cost-index
