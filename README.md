@@ -11,6 +11,7 @@ Open-data CSV dataset combining 50-state water hardness and EPA UCMR5 PFAS activ
 | File | Rows | Description |
 | :--- | ---: | :--- |
 | `us-water-treatment-cost-index-2026.csv` | 50 | State hardness (GPG/ppm), USGS tier, EPA UCMR5 PFAS activity tier, treatment flags, salt use, and modeled 10-year cost range |
+| `water-treatment-equipment-index.csv` | 5 | Verified Dec 2026 equipment price ranges, certification status, annual consumables, 10-year reference, and source URLs for the softener, RO, and whole-house filter models used in the model |
 
 ## Primary Data Sources
 
@@ -28,7 +29,7 @@ Open-data CSV dataset combining 50-state water hardness and EPA UCMR5 PFAS activ
 
 ## Key Findings (2026 Snapshot)
 
-- **Highest modeled 10-year core cost:** Indiana (`$4,267–$5,824`), New Mexico (`$4,226–$5,783`), Arizona (`$4,190–$5,747`), Texas (`$4,052–$5,609`), Florida (`$3,985–$5,542`).
+- **Highest modeled 10-year core cost:** Indiana (`$5,401–$7,125`), New Mexico (`$5,360–$7,084`), Arizona (`$5,324–$7,048`), Texas (`$5,186–$6,910`), Florida (`$5,119–$6,843`).
 - **27 states** average at least 7 GPG and trigger the softener stage; **30 states** fall in High or Moderate–High PFAS tiers; **15 states** trigger both.
 - **8 states** trigger neither routine stage on state averages alone: Alaska, Arkansas, Hawaii, Mississippi, Oregon, Tennessee, Vermont, and Washington — always verify your own CCR and UCMR5 result before ruling out treatment.
 - Softener salt use scales with hardness: at 14.8 GPG and 3 people, salt use is about `10.1 bags/yr` (`$760` over 10 years at `$7.50/bag`).
@@ -47,6 +48,17 @@ Open-data CSV dataset combining 50-state water hardness and EPA UCMR5 PFAS activ
 | `salt_bags_per_year` / `salt_cost_per_year_usd` | Estimated 3-person household salt use and annual cost |
 | `ten_year_cost_low_usd` / `ten_year_cost_high_usd` | Modeled 10-year core treatment cost range (USD) |
 | `cost_rank_low` | Rank by low-end 10-year cost (1 = highest) |
+
+## File Schema (`water-treatment-equipment-index.csv`)
+
+| Column | Description |
+| :--- | :--- |
+| `id` / `name` | Equipment slug and model name |
+| `category` / `role` | Equipment category and modeling role (softener stage, PFAS/POU stage, optional whole-house filter) |
+| `price_label` / `price_low_usd` / `price_high_usd` | Dated price range as published and parsed numeric bounds (USD, Dec 2026) |
+| `certification_status` | Certification listing status verified December 2026 |
+| `annual_consumables` / `ten_year_reference` | Annual consumable notes and 10-year reference cost framing |
+| `last_verified` / `source_url` | Verification date (`2026-12-16`) and official product/source URL |
 
 ## Limitations
 
