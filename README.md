@@ -1,5 +1,7 @@
 # U.S. Home Water Treatment Cost Index (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367806.svg)](https://doi.org/10.5281/zenodo.25367806)
+
 Open-data CSV dataset combining 50-state water hardness and EPA UCMR5 PFAS activity with verified equipment price ranges and a modeled 10-year treatment-cost range for a typical 3-person municipal household.
 
 - **Full Interactive Study, Methodology & State Planner:** [HomeWaterIndex — U.S. Home Water Treatment Cost Index & 10-Year Planner](https://homewaterindex.com/data/water-treatment-cost-index)
@@ -66,4 +68,4 @@ State averages are not household, utility, or ZIP-code measurements. UCMR5 resul
 
 ## Citation
 
-> HomeWaterIndex (2026). *U.S. Home Water Treatment Cost Index & 10-Year Planner (2026)*. https://homewaterindex.com/data/water-treatment-cost-index
+> HomeWaterIndex (2026). *U.S. Home Water Treatment Cost Index & 10-Year Planner (2026)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25367806 — Full study: https://homewaterindex.com/data/water-treatment-cost-index
